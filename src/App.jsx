@@ -182,7 +182,7 @@ export default function App() {
         style={{
           backgroundColor: "#5c76c9",
           textAlign: "center",
-          padding: "30px",
+          padding: "40px",
         }}
       >
         <a
@@ -198,6 +198,8 @@ export default function App() {
               borderRadius: "30px",
               fontSize: "18px",
               cursor: "pointer",
+              color: "#5c76c9",
+              fontWeight: "bold",
             }}
           >
             Contact Me
